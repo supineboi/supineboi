@@ -1,18 +1,36 @@
-### Hi there 👋
-lets Code .................
+# Hey, I'm Rahil 👋
 
-<!--
-**supineboi/supineboi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a software developer who enjoys building things, exploring how technology works, and occasionally going down rabbit holes trying to understand how something works under the hood.
 
-Here are some ideas to get you started:
+Most of my work revolves around **JavaScript, backend engineering, and AI-powered applications**. Lately, I've been particularly interested in Agentic AI, RAG systems, and giving LLMs the ability to interact with real-world applications through tools.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
-![bJk](https://user-images.githubusercontent.com/78414440/189933278-046273c1-6fee-40a1-9669-e62241bbdca7.gif)
+### What I'm exploring
+
+- 🤖 **AI Engineering** — Agentic RAG, multi-agent systems, MCP, and LLM tool calling.
+- ⚙️ **Backend Engineering** — Node.js, distributed systems, background processing, and database architecture.
+- 🎨 **Creative Development** — Three.js, React Three Fiber, GSAP, and experimenting with 3D on the web.
+- 🧪 **Learning by building** — I prefer turning concepts into working projects rather than stopping at tutorials.
+
+### A few things I've been building
+
+- **TrashBillion** — A satirical marketplace for buying and selling garbage, with an AI-powered support assistant.
+- **Agentic AI Assistant** — An assistant that retrieves product information, reasons over it, and performs approved actions using tools.
+- **Multi-Agent Email Automation** — An AI-powered system with specialized agents for managing email campaign workflows.
+
+### Tech I enjoy working with
+
+`JavaScript` `TypeScript` `Node.js` `React` `Python` `AWS` `MongoDB` `DynamoDB` `PostgreSQL` `Redis` `BullMQ` `MCP` `Three.js`
+
+### Outside the code
+
+Currently learning more about 3D modelling with Blender and exploring the intersection of AI and software engineering.
+
+### Find me around the web
+
+- 🌐 [Portfolio](https://portfolio.justrahil.com)
+- 💼 [LinkedIn](https://www.linkedin.com/in/justrahil)
+- 📧 [Email](mailto:khanmohdrahil44@gmail.com)
+
+---
+
+*Always curious. Always building.*
